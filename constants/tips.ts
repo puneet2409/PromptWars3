@@ -130,7 +130,7 @@ export const TIP_TEMPLATES: TipTemplate[] = [
     difficulty: 'medium',
     icon: '🍗',
     applies: (d) => d.diet.type === 'high_meat',
-    savingsKgPerYear: (d) => {
+    savingsKgPerYear: (_d) => {
       const high = DIET_FACTORS.high_meat.value;
       const med = DIET_FACTORS.medium_meat.value;
       return Math.max(0, (high - med) * (2 / 7));
